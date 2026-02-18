@@ -1,0 +1,312 @@
+/* Global Design System */
+:root {
+    --color-bg: #F9F6F0;
+    /* Warm paper backbone */
+    --color-text: #2C3E50;
+    /* Readable dark blue/grey */
+    --color-primary: #3A6B3A;
+    /* Nature Green - Authoritative yet calm */
+    --color-secondary: #8B5A2B;
+    /* Earthy brown for highlights */
+    --color-accent: #D9534F;
+    /* Soft Red for urgent CTAs */
+    --color-white: #FFFFFF;
+    --color-light-green: #E8F5E9;
+
+    --font-heading: 'Merriweather', serif;
+    /* Trust/Book feel */
+    --font-body: 'Inter', sans-serif;
+    /* Modern readability */
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.05);
+    --shadow-hover: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Reset & Basics */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+/* Utilities */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.highlight {
+    color: var(--color-accent);
+    font-weight: bold;
+}
+
+.bg-white {
+    background: var(--color-white);
+}
+
+.section-pad {
+    padding: 4rem 0;
+}
+
+/* Components */
+.btn-cta {
+    display: inline-block;
+    background-color: var(--color-accent);
+    color: var(--color-white);
+    padding: 1rem 2.5rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(217, 83, 79, 0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    animation: pulse 2s infinite;
+}
+
+.btn-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(217, 83, 79, 0.6);
+}
+
+/* Header */
+header {
+    background: var(--color-white);
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    font-family: var(--font-heading);
+}
+
+/* Hero Section */
+.hero {
+    padding: 3rem 0;
+    text-align: center;
+    background: linear-gradient(180deg, var(--color-bg) 0%, #FFFFFF 100%);
+}
+
+.hero-tag {
+    background: var(--color-light-green);
+    color: var(--color-primary);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.hero-img {
+    margin: 2rem auto;
+    border-radius: var(--radius-md);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    max-width: 300px;
+}
+
+/* Problem Section (The Grid) */
+.pain-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.pain-card {
+    background: var(--color-white);
+    padding: 1.5rem 0.5rem;
+    border: 1px solid #E0E0E0;
+    border-radius: var(--radius-sm);
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: free;
+}
+
+.pain-card:hover {
+    /* Reduced hover for mobile/touch */
+    border-color: var(--color-primary);
+}
+
+/* Feature/Example Section */
+.feature-box {
+    background: var(--color-light-green);
+    border-radius: var(--radius-md);
+    padding: 2rem;
+    margin: 2rem 0;
+    border-left: 5px solid var(--color-primary);
+}
+
+/* Author Section */
+.author-box {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background: var(--color-white);
+    padding: 2rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft);
+    margin: 3rem 0;
+}
+
+.author-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--color-primary);
+}
+
+/* Guarantee */
+.guarantee-badge {
+    width: 100px;
+    margin: 0 auto 1rem;
+}
+
+/* Footer */
+footer {
+    background: #1a1a1a;
+    color: #fff;
+    text-align: center;
+    padding: 3rem 0;
+    margin-top: 4rem;
+}
+
+footer a {
+    color: #aaa;
+    font-size: 0.9rem;
+    margin: 0 10px;
+}
+
+/* Animations */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(217, 83, 79, 0.7);
+    }
+
+    70% {
+        box-shadow: 0 0 0 10px rgba(217, 83, 79, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(217, 83, 79, 0);
+    }
+}
+
+/* Scroll Animation Classes */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Info Box / Pillars Section */
+.pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.pillar-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: var(--radius-md);
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+    border-bottom: 4px solid var(--color-primary);
+    transition: transform 0.3s;
+}
+
+.pillar-card:hover {
+    transform: translateY(-5px);
+}
+
+.pillar-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+/* Mobile Media Queries */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.75rem;
+    }
+
+    .author-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .pain-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
